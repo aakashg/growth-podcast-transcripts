@@ -4591,5 +4591,20 @@
   "source": "Substack episode transcript (aired audio)",
   "file": "episodes/2026-12-02-evals-llm-judge.md",
   "sponsors": []
+ },
+ {
+  "title": "The Ultimate Guide to ChatGPT Plugins, with the guy who made $500K ARR off them",
+  "subtitle": "Pietro Schirano (ex-Anthropic) is the CEO of MagicPath, and he's mastered ChatGPT plugins. Today, he teaches you them.",
+  "date": "2026-12-03",
+  "host": "Aakash Gupta",
+  "guests": "Pietro Schirano",
+  "speaker_names": "substack",
+  "substack_url": "https://www.news.aakashg.com/p/build-chatgpt-plugin",
+  "youtube_url": "https://www.youtube.com/watch?v=i4drpjZN1CI",
+  "duration": "00:49:11",
+  "word_count": 9844,
+  "source": "Substack episode transcript (aired audio)",
+  "file": "episodes/2026-12-03-build-chatgpt-plugin.md",
+  "sponsors": []
  }
 ]
