@@ -4,7 +4,7 @@
 
 Every episode of The Growth Podcast with Aakash Gupta, as markdown, free to build on.
 
-**168 episodes. 220 hours. 2.32 million words. 153 guests.** August 2024 to December 2026.
+**171 episodes. 222 hours. 2.34 million words. 155 guests.** August 2024 to December 2026.
 
 Each line carries the speaker and the second it was said, so anything you build can link straight back to the guest
 saying it.

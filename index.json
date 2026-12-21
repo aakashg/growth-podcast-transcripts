@@ -4606,5 +4606,50 @@
   "source": "Substack episode transcript (aired audio)",
   "file": "episodes/2026-12-03-build-chatgpt-plugin.md",
   "sponsors": []
+ },
+ {
+  "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
+  "subtitle": "Avinoam Zelenko gets 3 to 4 customer calls a day without recruiting anyone. Here’s how.",
+  "date": "2026-12-07",
+  "host": "Aakash Gupta",
+  "guests": "Avinoam Zelenko",
+  "speaker_names": "substack",
+  "substack_url": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
+  "youtube_url": "https://www.youtube.com/watch?v=k7bTg1mmwUA",
+  "duration": "00:48:48",
+  "word_count": 9554,
+  "source": "Substack episode transcript (aired audio)",
+  "file": "episodes/2026-12-07-automate-customer-feedback-loop.md",
+  "sponsors": []
+ },
+ {
+  "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
+  "subtitle": "From evals to input and output metrics, how Microsoft measures its Excel Copilot (and how it beat OpenAI and Anthropic)",
+  "date": "2026-12-10",
+  "host": "Aakash Gupta",
+  "guests": "Sumit Chauhan",
+  "speaker_names": "inferred",
+  "substack_url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
+  "youtube_url": "https://www.youtube.com/watch?v=OrBOXb4EoX8",
+  "duration": "00:19:28",
+  "word_count": 3559,
+  "source": "Substack episode transcript (aired audio)",
+  "file": "episodes/2026-12-10-excel-agent-ship-decision.md",
+  "sponsors": []
+ },
+ {
+  "title": "The Rise of the Full-Stack Builder",
+  "subtitle": "I told a room of CTOs what the full-stack builder really means. Here's the whole talk.",
+  "date": "2026-12-16",
+  "host": "Aakash Gupta",
+  "guests": "",
+  "speaker_names": "inferred",
+  "substack_url": "https://www.news.aakashg.com/p/product-builder-keynote",
+  "youtube_url": "https://www.youtube.com/watch?v=H0aBWZjypos",
+  "duration": "00:36:03",
+  "word_count": 5830,
+  "source": "Substack episode transcript (aired audio)",
+  "file": "episodes/2026-12-16-product-builder-keynote.md",
+  "sponsors": []
  }
 ]
