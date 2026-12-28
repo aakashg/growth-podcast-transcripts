@@ -4,7 +4,7 @@
 
 Every episode of The Growth Podcast with Aakash Gupta, as markdown, free to build on.
 
-**172 episodes. 223 hours. 2.35 million words. 156 guests.** August 2024 to December 2026.
+**174 episodes. 224 hours. 2.36 million words. 158 guests.** August 2024 to December 2026.
 
 Each line carries the speaker and the second it was said, so anything you build can link straight back to the guest
 saying it.
@@ -72,7 +72,8 @@ Details and the deadline: [the launch post](https://www.news.aakashg.com/p/pod-t
 From the aired audio of each episode, the same transcript that sits on its Substack page, so nothing here is off-air.
 131 episodes carry speaker names from the episode's speaker map, 29 had names set from the title and the host's intro
 and were checked by hand, and 4 come from the YouTube caption track with speakers not separated (`speaker_names` in the
-frontmatter says which). Transcripts are machine-made: check a quote against the audio before you publish it.
+frontmatter says which). The newest episodes without a Substack transcript use a transcript of the aired YouTube
+video with speakers checked by hand (`speaker_names: "hand-checked"`). Transcripts are machine-made: check a quote against the audio before you publish it.
 
 ## Advertise
 

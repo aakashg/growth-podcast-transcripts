@@ -4666,5 +4666,35 @@
   "source": "Substack episode transcript (aired audio)",
   "file": "episodes/2026-12-21-ai-usage-ladder.md",
   "sponsors": []
+ },
+ {
+  "title": "The Ultimate Guide to Managing a Team of Agents",
+  "subtitle": "Which agents to hire first, when to let them run alone, and what we found when we tested them.",
+  "date": "2026-12-24",
+  "host": "Aakash Gupta",
+  "guests": "Rachel Dowling",
+  "speaker_names": "hand-checked",
+  "substack_url": "https://www.news.aakashg.com/p/grok-bot-for-pms",
+  "youtube_url": "https://www.youtube.com/watch?v=uMOfeyN6_rc",
+  "duration": "00:51:09",
+  "word_count": 6987,
+  "source": "Transcript of the aired YouTube episode",
+  "file": "episodes/2026-12-24-grok-bot-for-pms.md",
+  "sponsors": []
+ },
+ {
+  "title": "You should be AI prototyping live in meetings.",
+  "subtitle": "AI prototyping has come so far that you can actually do it live with stakeholders and execs.",
+  "date": "2026-12-28",
+  "host": "Aakash Gupta",
+  "guests": "Dejan Krstic",
+  "speaker_names": "hand-checked",
+  "substack_url": "https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting",
+  "youtube_url": "https://www.youtube.com/watch?v=QDdA4g4_cK8",
+  "duration": "00:30:29",
+  "word_count": 3530,
+  "source": "Transcript of the aired YouTube episode",
+  "file": "episodes/2026-12-28-ai-prototyping-stakeholder-meeting.md",
+  "sponsors": []
  }
 ]
