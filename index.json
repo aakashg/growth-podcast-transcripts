@@ -4696,5 +4696,35 @@
   "source": "Transcript of the aired YouTube episode",
   "file": "episodes/2026-12-28-ai-prototyping-stakeholder-meeting.md",
   "sponsors": []
+ },
+ {
+  "title": "How the PM Role Becomes the Product Builder by 2030, with SC Moatti, Founder of Products That Count",
+  "subtitle": "Why one person can now do the work of 12, and how the best CPOs think like investors.",
+  "date": "2026-12-30",
+  "host": "Aakash Gupta",
+  "guests": "SC Moatti",
+  "speaker_names": "inferred",
+  "substack_url": "https://www.news.aakashg.com/p/sc-moatti-podcast",
+  "youtube_url": "https://www.youtube.com/watch?v=CjbPcALj668",
+  "duration": "00:38:57",
+  "word_count": 6226,
+  "source": "Substack episode transcript (aired audio)",
+  "file": "episodes/2026-12-30-sc-moatti-podcast.md",
+  "sponsors": []
+ },
+ {
+  "title": "Masterclass: How to Build Products for AI Agents",
+  "subtitle": "In 2027, more of your users than ever are going to be agents. Here's how to build products for them.",
+  "date": "2027-01-02",
+  "host": "Aakash Gupta",
+  "guests": "Charles Lamanna",
+  "speaker_names": "inferred",
+  "substack_url": "https://www.news.aakashg.com/p/build-products-for-ai-agents",
+  "youtube_url": "https://www.youtube.com/watch?v=ksWI-Hk9XCg",
+  "duration": "00:27:52",
+  "word_count": 5403,
+  "source": "Substack episode transcript (aired audio)",
+  "file": "episodes/2027-01-02-build-products-for-ai-agents.md",
+  "sponsors": []
  }
 ]
